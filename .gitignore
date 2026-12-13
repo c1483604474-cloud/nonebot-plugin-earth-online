@@ -1,0 +1,12 @@
+.*env*
+*.p8
+*.pem
+*.log
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+data/
+binding.json
+.DS_Store

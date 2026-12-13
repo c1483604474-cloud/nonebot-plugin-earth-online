@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nonebot-plugin-earth-online"
+version = "1.0.0"
+description = "QQ 个人私聊连接地球Online，管理任务、日程与契约"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "地球Online"}]
+
+dependencies = [
+  "nonebot2>=2.5,<3",
+  "nonebot-adapter-onebot>=2.4.6,<3",
+  "nonebot-adapter-qq>=1.7.4,<2",
+  "nonebot-plugin-localstore>=0.7.4,<1",
+]
+
+[project.urls]
+Homepage = "https://github.com/c1483604474-cloud/nonebot-plugin-earth-online"
+
+[tool.hatch.build.targets.wheel]
+packages = ["nonebot_plugin_earth_online"]
+
+[tool.hatch.build.targets.sdist]
+include = ["nonebot_plugin_earth_online/*.py", "README.md", "pyproject.toml", "LICENSE"]
